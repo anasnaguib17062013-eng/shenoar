@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>شنيور — سوق الحرفيين</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>شنيور — سوق الحرفيين</h1>
+      <p class="muted">اكتب المنطقة أو اختار نوع الخدمة لعرض الحرفيين المتاحين مع الأسعار</p>
+    </header>
+
+    <section class="controls">
+      <input id="areaInput" placeholder="اكتب اسم المنطقة (مثال: المنصورة)" />
+      <select id="categorySelect">
+        <option value="all">كل الخدمات</option>
+        <option>كهربائي</option>
+        <option>سباك</option>
+        <option>نقاش</option>
+        <option>نجار</option>
+        <option>حداد</option>
+        <option>نجار ستاير</option>
+      </select>
+      <button id="searchBtn">ابحث</button>
+      <button id="resetBtn" class="ghost">إعادة</button>
+    </section>
+
+    <section id="results">
+      <!-- النتائج تظهر هنا -->
+    </section>
+
+    <footer class="footer">
+      <small>نسخة جاهزة للرفع على GitHub — shenoar</small>
+    </footer>
+  </div>
+
+  <template id="cardTpl">
+    <div class="card">
+      <div class="card-left">
+        <div class="avatar"></div>
+      </div>
+      <div class="card-body">
+        <div class="row top">
+          <div class="name"></div>
+          <div class="price"></div>
+        </div>
+        <div class="row small">
+          <div class="cat"></div>
+          <div class="area"></div>
+        </div>
+        <div class="actions">
+          <a class="call" href="#">اتصال</a>
+          <button class="copy">نسخ رقم</button>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
